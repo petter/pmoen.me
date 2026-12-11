@@ -3,12 +3,12 @@ import { twMerge } from 'tailwind-merge';
 
 const SOCIAL_LINKS = [
   { label: 'GitHub', href: 'https://github.com/petter', icon: FaGithub },
+  { label: 'X (Twitter)', href: 'https://x.com/pettersmoen', icon: FaXTwitter },
   {
     label: 'Bluesky',
     href: 'https://bsky.app/profile/pmoen.me',
     icon: FaBluesky,
   },
-  { label: 'X (Twitter)', href: 'https://x.com/pettersmoen', icon: FaXTwitter },
   {
     label: 'LinkedIn',
     href: 'https://linkedin.com/in/pettersmoen',

@@ -38,12 +38,12 @@ export default function TalksPage() {
           Always happy to speak about React, frontend architecture, and AI
           tooling at meetups or conferences — feel free to reach out on{' '}
           <a
-            href="https://bsky.app/profile/pmoen.me"
+            href="https://x.com/pettersmoen"
             target="_blank"
             rel="noopener noreferrer"
             className="border-b border-amber-300/65 text-stone-200 transition-colors hover:border-amber-300 hover:text-amber-200"
           >
-            Bluesky
+            X
           </a>{' '}
           or{' '}
           <a
