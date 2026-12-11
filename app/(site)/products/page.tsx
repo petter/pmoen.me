@@ -39,6 +39,13 @@ const PRODUCTS = [
       'A macOS desktop app that runs coding agents on a kanban board. Each card gets its own git worktree and branch, letting agents work in parallel. Supports any ACP agent — Claude, Gemini, Codex, Cursor, Copilot.',
     techStack: ['Electron', 'React', 'TypeScript', 'Vite', 'ACP'],
   },
+  {
+    href: 'https://backgammon.pmoen.me',
+    name: 'Backgammon Rogue-like',
+    description:
+      'Backgammon with cards. Draft a card each turn, then roll, move, and play your hand to bend the rules. Play a friend with an invite link, get matched with a stranger, or pass the device in hot-seat mode.',
+    techStack: ['Three.js', 'TypeScript', 'Vite', 'GSAP', 'Redis'],
+  },
 ] as const;
 
 export default function ProductsPage() {
